@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- 外圈六边形 -->
+  <polygon points="60,4 108,32 108,88 60,116 12,88 12,32"
+           fill="none" stroke="#5f8560" stroke-width="2" opacity="0.6"/>
+  <!-- 内圈六边形 -->
+  <polygon points="60,16 96,37 96,83 60,104 24,83 24,37"
+           fill="none" stroke="#5f8560" stroke-width="1.5" opacity="0.3"/>
+  <!-- 中心圆 -->
+  <circle cx="60" cy="60" r="14" fill="#5f8560" opacity="0.15"/>
+  <circle cx="60" cy="60" r="6" fill="#5f8560" opacity="0.8"/>
+  <!-- 左上节点 -->
+  <circle cx="38" cy="42" r="3.5" fill="#7a8f7a" opacity="0.7"/>
+  <line x1="42" y1="45" x2="54" y2="54" stroke="#7a8f7a" stroke-width="1" opacity="0.4"/>
+  <!-- 右上节点 -->
+  <circle cx="82" cy="42" r="3.5" fill="#6a8090" opacity="0.7"/>
+  <line x1="78" y1="45" x2="66" y2="54" stroke="#6a8090" stroke-width="1" opacity="0.4"/>
+  <!-- 下方节点 -->
+  <circle cx="60" cy="86" r="3.5" fill="#9a8f70" opacity="0.7"/>
+  <line x1="60" y1="82" x2="60" y2="74" stroke="#9a8f70" stroke-width="1" opacity="0.4"/>
+  <!-- 对话气泡尾部 -->
+  <polygon points="54,66 60,76 66,66" fill="#5f8560" opacity="0.5"/>
+</svg>
